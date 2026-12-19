@@ -8,6 +8,6 @@ class PracticalTest02MainActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_practical_test02_main)
 
-        
+
     }
 }
