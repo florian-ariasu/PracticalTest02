@@ -1,2 +1,3 @@
 # PracticalTest02
-Student: Ariasu Florian-Andrei 342C2
+Student: Ariasu Florian-Andrei
+Grupa: 342C2
